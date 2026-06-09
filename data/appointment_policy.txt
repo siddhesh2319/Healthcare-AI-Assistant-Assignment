@@ -1,0 +1,21 @@
+Appointments may be scheduled up to 30 days in advance.
+
+Primary care appointments are available Monday through Saturday.
+
+Cardiology appointments are available Monday through Friday.
+
+Patients should arrive 15 minutes before their scheduled appointment time.
+
+Patients arriving more than 20 minutes late may be required to reschedule.
+
+Appointment reminders are sent by email and SMS 24 hours before the appointment.
+
+Patients may cancel or reschedule appointments through the patient portal.
+
+Cancellations should be made at least 24 hours before the appointment.
+
+Repeated no-show appointments may result in scheduling restrictions.
+
+Specialist appointments may require a referral from a primary care physician.
+
+Walk-in appointments are subject to provider availability.

@@ -1,0 +1,21 @@
+Patient information must not be disclosed without authorization.
+
+All healthcare records must remain encrypted at rest and in transit.
+
+Only authorized personnel may access patient records.
+
+Employees must complete privacy and security training annually.
+
+Patient records should only be accessed for legitimate healthcare purposes.
+
+Unauthorized disclosure of patient information may result in disciplinary action.
+
+Electronic records must be protected through authentication and access controls.
+
+Portable devices containing patient information must be encrypted.
+
+Patients may request copies of their medical records through approved procedures.
+
+Healthcare providers must report security incidents according to organizational policy.
+
+All data access activities are subject to auditing and monitoring.

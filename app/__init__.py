@@ -1,0 +1,2 @@
+"""Healthcare AI Assistant package."""
+

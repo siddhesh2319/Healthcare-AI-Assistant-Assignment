@@ -1,0 +1,19 @@
+Medication refill requests can be submitted through the patient portal.
+
+Patients should request refills at least five business days before running out of medication.
+
+Only medications previously prescribed by an authorized provider are eligible for refill requests.
+
+Controlled substances cannot be refilled through standard refill requests.
+
+Providers may require a follow-up appointment before approving a refill.
+
+Medication refill requests are reviewed during normal business hours.
+
+Patients will receive notification when a refill request is approved or denied.
+
+Refills may be delayed if laboratory testing or clinical evaluations are required.
+
+Emergency refill requests are handled on a case-by-case basis.
+
+Patients should contact emergency services for urgent medical situations.
